@@ -18,8 +18,6 @@ dist-ssr
 *.tsbuildinfo
 
 # Local env (keep .env.example tracked)
-.env
-.env.*
 !.env.example
 
 # Wrangler / Cloudflare
@@ -27,7 +25,6 @@ dist-ssr
 .dev.vars
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -39,3 +36,7 @@ dist-ssr
 
 # Stray template workspace repo
 .workspace/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
